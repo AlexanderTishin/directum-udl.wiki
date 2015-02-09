@@ -74,6 +74,7 @@
  * [UDL_GetAddWhereForFilterByOurFirmDetail](https://github.com/AlexanderTishin/directum-udl/wiki/GetAddWhereForFilterByOurFirmDetail)
  * [UDL_GetLeaderReferenceName](https://github.com/AlexanderTishin/directum-udl/wiki/GetLeaderReferenceName)
  * [UDL_GetMaxNumber](https://github.com/AlexanderTishin/directum-udl/wiki/GetMaxNumber)
+ * [UDL_GetRecordDoubles](https://github.com/AlexanderTishin/directum-udl/wiki/GetRecordDoubles)
  * [UDL_GetRecordFamily](https://github.com/AlexanderTishin/directum-udl/wiki/GetRecordFamily)
  * [UDL_GetRecordFamilyByCode](https://github.com/AlexanderTishin/directum-udl/wiki/GetRecordFamilyByCode)
  * [UDL_GetSubordinateRecords](https://github.com/AlexanderTishin/directum-udl/wiki/GetSubordinateRecords)
