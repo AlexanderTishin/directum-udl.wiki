@@ -18,6 +18,7 @@
  * [UDL_GetEDocVersionCreateDate](https://github.com/AlexanderTishin/directum-udl/wiki/GetEDocVersionCreateDate)
  * [UDL_ShowEDocument](https://github.com/AlexanderTishin/directum-udl/wiki/ShowEDocument)
 * [Работа с задачами и заданиями](https://github.com/AlexanderTishin/directum-udl/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%D0%BC%D0%B8-%D0%B8-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+ * [UDL_AbortJobByWorkFlowBlockID](https://github.com/AlexanderTishin/directum-udl/wiki/AbortJobByWorkFlowBlockID)
  * [UDL_AbortTaskByID](https://github.com/AlexanderTishin/directum-udl/wiki/AbortTaskByID)
  * [UDL_GetTaskHierarchy](https://github.com/AlexanderTishin/directum-udl/wiki/GetTaskHierarchy)
  * [UDL_PerformJobByID](https://github.com/AlexanderTishin/directum-udl/wiki/PerformJobByID)
