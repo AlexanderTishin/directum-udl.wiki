@@ -40,6 +40,7 @@
  * [UDL_CalculateRoleByRefEDocParam](https://github.com/AlexanderTishin/directum-udl/wiki/CalculateRoleByRefEDocParam)
  * [UDL_ClearTaskParam](https://github.com/AlexanderTishin/directum-udl/wiki/ClearTaskParam)
  * [UDL_FindValueInTaskParamCollection](https://github.com/AlexanderTishin/directum-udl/wiki/FindValueInTaskParamCollection)
+ * [UDL_GetRecordNameByReferenceParam](https://github.com/AlexanderTishin/directum-udl/wiki/GetRecordNameByReferenceParam)
  * [UDL_GetRoleMembers](https://github.com/AlexanderTishin/directum-udl/wiki/GetRoleMembers)
  * [UDL_SetTaskParamByAnotherTaskParam](https://github.com/AlexanderTishin/directum-udl/wiki/SetTaskParamByAnotherTaskParam)
  * [UDL_WFBlockApplySpecialRights](https://github.com/AlexanderTishin/directum-udl/wiki/WFBlockApplySpecialRights)
