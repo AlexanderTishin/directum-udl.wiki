@@ -54,6 +54,7 @@
 * [Работа со справочниками и ТКЭД](https://github.com/AlexanderTishin/directum-udl/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81%D0%BE-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B8-%D0%A2%D0%9A%D0%AD%D0%94)
  * [UDL_AttachedToTaskSearch](https://github.com/AlexanderTishin/directum-udl/wiki/AttachedToTaskSearch)
  * [UDL_BoundDocumentSearch](https://github.com/AlexanderTishin/directum-udl/wiki/BoundDocumentSearch)
+ * [UDL_CheckRecordForDoubles](https://github.com/AlexanderTishin/directum-udl/wiki/CheckRecordForDoubles)
  * [UDL_CheckRecordUniqueness](https://github.com/AlexanderTishin/directum-udl/wiki/CheckRecordUniqueness)
  * [UDL_CheckRequiredRequisite](https://github.com/AlexanderTishin/directum-udl/wiki/CheckRequiredRequisite)
  * [UDL_CopyRequisiteValue](https://github.com/AlexanderTishin/directum-udl/wiki/CopyRequisiteValue)
