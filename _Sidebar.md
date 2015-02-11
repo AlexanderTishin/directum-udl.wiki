@@ -81,6 +81,7 @@
  * [UDL_GetReferenceSingularTitle](https://github.com/AlexanderTishin/directum-udl/wiki/GetReferenceSingularTitle)
  * [UDL_GetSubordinateRecords](https://github.com/AlexanderTishin/directum-udl/wiki/GetSubordinateRecords)
  * [UDL_SelectAutomatedEmployees](https://github.com/AlexanderTishin/directum-udl/wiki/SelectAutomatedEmployees)
+ * [UDL_SelectFromReferenceAction](https://github.com/AlexanderTishin/directum-udl/wiki/SelectFromReferenceAction)
  * [UDL_SelectHeadOfOurFirms](https://github.com/AlexanderTishin/directum-udl/wiki/SelectHeadOfOurFirms)
  * [UDL_SetAvailabilityActions](https://github.com/AlexanderTishin/directum-udl/wiki/SetAvailabilityActions)
  * [UDL_SetAvailabilityControls](https://github.com/AlexanderTishin/directum-udl/wiki/SetAvailabilityControls)
