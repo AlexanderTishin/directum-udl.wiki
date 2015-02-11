@@ -25,6 +25,7 @@
 * [Работа с отчетами](https://github.com/AlexanderTishin/directum-udl/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8)
  * [UDL_ReportExecute](https://github.com/AlexanderTishin/directum-udl/wiki/ReportExecute)
 * [Работа с пользователями и работниками](https://github.com/AlexanderTishin/directum-udl/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F%D0%BC%D0%B8-%D0%B8-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8)
+ * [UDL_CreateOrUpdateUserGroup](https://github.com/AlexanderTishin/directum-udl/wiki/CreateOrUpdateUserGroup)
  * [UDL_CreateUser](https://github.com/AlexanderTishin/directum-udl/wiki/CreateUser)
  * [UDL_DeleteUser](https://github.com/AlexanderTishin/directum-udl/wiki/DeleteUser)
  * [UDL_GenerateDBUser](https://github.com/AlexanderTishin/directum-udl/wiki/GenerateDBUser)
